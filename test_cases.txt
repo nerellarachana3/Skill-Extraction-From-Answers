@@ -1,0 +1,86 @@
+
+TEST CASE 1
+Input:
+I used Python and Docker in my internship.
+
+Expected Output:
+{
+"skills": ["Docker", "Python"]
+}
+
+---
+
+TEST CASE 2
+Input:
+I developed applications using React and Flask.
+
+Expected Output:
+{
+"skills": ["Flask", "React"]
+}
+
+---
+
+TEST CASE 3
+Input:
+I worked with JS and K8s.
+
+Expected Output:
+{
+"skills": ["JavaScript", "Kubernetes"]
+}
+
+---
+
+TEST CASE 4
+Input:
+I know Phyton and Dockr.
+
+Expected Output:
+{
+"skills": ["Docker", "Python"]
+}
+
+---
+
+TEST CASE 5
+Input:
+Python python PYTHON
+
+Expected Output:
+{
+"skills": ["Python"]
+}
+
+---
+
+TEST CASE 6
+Input:
+I have experience with AWS, GitHub and Linux.
+
+Expected Output:
+{
+"skills": ["AWS", "GitHub", "Linux"]
+}
+
+---
+
+TEST CASE 7
+Input:
+I built APIs using Django and Docker and deployed them on AWS.
+
+Expected Output:
+{
+"skills": ["AWS", "Django", "Docker"]
+}
+
+---
+
+TEST CASE 8
+Input:
+I used Scikit Learn for machine learning projects.
+
+Expected Output:
+{
+"skills": ["Scikit-Learn"]
+}
